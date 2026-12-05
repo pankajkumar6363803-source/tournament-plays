@@ -1,125 +1,72 @@
 <!doctype html>
 <html lang="en">
-<<meta name="google-site-verification" content="BlcLrJH9SbmcWN5FN8CHtbY8TA-5S1y9E-HmqMIYxvo" />>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b12">
-  <meta name="description" content="Tournament Plays APK downloads. Get Android apps, version details and safe download links.">
-  <title>Tournament Plays — APK Downloads</title>
-  <style>
-    :root{--bg:#090b12;--panel:#111522;--panel2:#171d2d;--text:#f5f7ff;--muted:#9aa4bb;--line:#252d42;--accent:#8b5cf6;--accent2:#22d3ee;--green:#35d39a}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#30205d 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
-    header{border-bottom:1px solid #ffffff12;background:#090b12cc;backdrop-filter:blur(14px);position:sticky;top:0;z-index:5}
-    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.4px}
-    .logo{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 8px 28px #8b5cf644;font-size:19px}
-    .brand small{display:block;color:var(--muted);font-size:10px;font-weight:650;letter-spacing:1.5px}
-    .navlink{color:var(--muted);font-weight:650}.navlink:hover{color:white}
-    .hero{padding:76px 0 48px;text-align:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #8b5cf655;background:#8b5cf615;color:#c4b5fd;border-radius:99px;padding:7px 13px;font-size:12px;font-weight:750}
-    .dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}
-    h1{font-size:clamp(36px,7vw,66px);line-height:1.04;letter-spacing:-2.7px;margin:20px auto 15px;max-width:850px}
-    h1 span{background:linear-gradient(90deg,#c4b5fd,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .hero p{max-width:610px;margin:0 auto;color:var(--muted);font-size:16px}
-    .hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:27px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;border:1px solid var(--line);background:var(--panel2);cursor:pointer}
-    .btn.primary{border:0;background:linear-gradient(100deg,var(--accent),#6d5dfc);box-shadow:0 10px 30px #7048e944}.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:650px;margin:44px auto 0}
-    .stat{background:#ffffff08;border:1px solid #ffffff12;border-radius:15px;padding:15px}.stat strong{display:block;font-size:19px}.stat span{color:var(--muted);font-size:12px}
-    section{padding:30px 0 58px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:19px}
-    h2{font-size:25px;letter-spacing:-.7px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
-    .search{width:min(310px,100%);background:var(--panel);border:1px solid var(--line);color:white;padding:12px 14px;border-radius:12px;outline:none}.search:focus{border-color:var(--accent)}
-    .apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .app{background:linear-gradient(145deg,#151b2b,#101421);border:1px solid var(--line);border-radius:19px;padding:19px;display:flex;gap:15px;min-width:0;transition:.2s}
-    .app:hover{border-color:#8b5cf677;transform:translateY(-2px)}
-    .appicon{width:65px;height:65px;flex:0 0 65px;border-radius:18px;background:linear-gradient(135deg,#282044,#153746);display:grid;place-items:center;font-size:26px;border:1px solid #ffffff14}
-    .appmain{min-width:0;flex:1}.app h3{margin:0;font-size:17px}.meta{color:var(--muted);font-size:12px;margin:3px 0 9px}
-    .desc{color:#c0c8d8;font-size:13px;margin:0 0 14px}.appfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-    .version{color:var(--muted);font-size:11px}.download{background:#8b5cf6;color:white;border-radius:10px;padding:9px 13px;font-size:12px;font-weight:850}
-    .empty{display:none;text-align:center;color:var(--muted);padding:35px;border:1px dashed var(--line);border-radius:15px}
-    .notice{display:flex;gap:13px;padding:17px;border-radius:15px;background:#0e2630;border:1px solid #1b5960;color:#c6f6f7;font-size:13px}
-    .notice strong{display:block;color:#eaffff;margin-bottom:3px}
-    .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.step{padding:17px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}.step b{display:block;margin:7px 0 4px}.step p{margin:0;color:var(--muted);font-size:13px}
-    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:700px){.hero{padding:57px 0 35px}.stats{gap:7px}.stat{padding:12px 6px}.stat strong{font-size:16px}.stat span{font-size:10px}.apps{grid-template-columns:1fr}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.how{grid-template-columns:1fr}.app{padding:15px}.nav{height:64px}}
-    @media(max-width:380px){.appicon{width:54px;height:54px;flex-basis:54px}.appfoot{align-items:flex-start;flex-direction:column}}
-  </style>
+<head>
+<meta name="google-site-verification" content="BlcLrJH9SbmcWN5FN8CHtbY8TA-5S1y9E-HmqMIYxvo" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<meta name="description" content="Tournament Plays APK download page. Download the Android app.">
+<title>Tournament Plays APK Download</title>
+<style>
+:root{--bg:#090b12;--panel:#121827;--line:#29334a;--muted:#a4aec2;--white:#f7f8ff;--purple:#8b5cf6;--cyan:#22d3ee;--green:#35d39a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#35235e 0,transparent 50%),var(--bg);color:var(--white);font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{width:min(920px,calc(100% - 30px));margin:auto}
+header{border-bottom:1px solid #ffffff14;background:#090b12eF}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:11px;align-items:center;font-weight:900;letter-spacing:.3px}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),var(--cyan));font-weight:950;color:white}
+.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:1.6px}.nav a{color:#d8d9e6;text-decoration:none;font-size:13px}
+.hero{text-align:center;padding:64px 0 32px}.pill{display:inline-block;border:1px solid #8b5cf655;background:#8b5cf61a;color:#d7c8ff;border-radius:99px;padding:6px 13px;font-size:12px;font-weight:800}
+h1{font-size:clamp(36px,8vw,62px);line-height:1.08;letter-spacing:-2px;margin:18px 0 12px}.gradient{background:linear-gradient(90deg,#c4b5fd,#67e8f9);background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:580px;margin:0 auto}
+.card{margin:24px auto 0;max-width:660px;text-align:left;padding:22px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#171e30,#101522);box-shadow:0 22px 70px #0005}
+.apphead{display:flex;align-items:center;gap:15px}.appicon{width:68px;height:68px;flex:0 0 68px;border-radius:19px;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,#34235d,#123b4a);border:1px solid #ffffff1a}
+h2{margin:0;font-size:22px}.sub{color:var(--muted);font-size:13px}.tag{display:inline-block;color:#a7f3d0;background:#064e3b55;border:1px solid #10b98155;padding:3px 9px;border-radius:99px;font-size:11px;margin-top:6px}
+.details{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px 0}.detail{background:#ffffff08;border:1px solid #ffffff10;border-radius:12px;padding:10px;text-align:center}.detail b{display:block;font-size:14px}.detail span{font-size:11px;color:var(--muted)}
+.desc{color:#c5ccdc;font-size:14px;margin:0 0 18px}
+.download{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:15px 18px;border-radius:13px;background:linear-gradient(100deg,var(--purple),#655cf5);color:#fff;text-decoration:none;font-weight:900;font-size:16px;box-shadow:0 12px 28px #7654ed40}
+.download:active{transform:scale(.99)}.under{text-align:center;color:var(--muted);font-size:11px;margin:10px 0 0}
+section{padding:28px 0 46px}h3{font-size:22px;margin:0 0 14px}.info{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:16px;margin-top:12px}.info p{margin:0;color:var(--muted);font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{padding:15px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.step b{display:block;margin:5px 0}.step span{color:var(--cyan);font-weight:900}.step p{margin:0;color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:600px){.hero{padding-top:48px}.card{padding:17px}.steps{grid-template-columns:1fr}.details{gap:6px}.detail{padding:8px 3px}.detail b{font-size:12px}.detail span{font-size:10px}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#"><span class="logo">TP</span><span>TOURNAMENT PLAYS<small>APK DOWNLOAD CENTER</small></span></a>
-  <a class="navlink" href="#downloads">Downloads ↓</a>
+<a class="brand" href="#"><span class="logo">TP</span><span>TOURNAMENT PLAYS<small>APK DOWNLOAD CENTER</small></span></a>
+<a href="#install">How to install</a>
 </div></header>
-
 <main>
-  <div class="wrap hero">
-    <div class="eyebrow"><span class="dot"></span> ANDROID APP DOWNLOADS</div>
-    <h1>Your apps. <span>One place.</span></h1>
-    <p>Welcome to Tournament Plays. Find app details, check versions and download Android APK files directly.</p>
-    <div class="hero-actions">
-      <a class="btn primary" href="#downloads">Explore APKs <span>↗</span></a>
-      <a class="btn" href="#how">How to install</a>
-    </div>
-    <div class="stats">
-      <div class="stat"><strong>Android</strong><span>APK downloads</span></div>
-      <div class="stat"><strong>Free</strong><span>Website access</span></div>
-      <div class="stat"><strong>Direct</strong><span>Download links</span></div>
-    </div>
-  </div>
-
-  <section class="wrap" id="downloads">
-    <div class="section-head">
-      <div><h2>Available apps</h2><p>Choose an app to view its download link.</p></div>
-      <input class="search" id="search" type="search" placeholder="Search apps..." aria-label="Search apps">
-    </div>
-    <div class="apps" id="app-list">
-      <!-- EDIT THIS CARD: replace # with your actual APK download URL -->
-      <article class="app" data-search="tournament plays tournament plays apk android">
-        <div class="appicon">📱</div>
-        <div class="appmain">
-          <h3>Tournament Plays</h3>
-          <div class="meta">Android app · Tournament</div>
-          <p class="desc">Download Tournament Plays for Android. Get the latest APK directly from the project release.</p>
-          <div class="appfoot"><span class="version">Version 1.0.0 · APK</span><a class="download" href="https://github.com/pankajkumar6363803-source/tournament-plays/releases/download/v1.0.0/Tournament.Plays.apk" aria-label="Download Tournament Plays APK" target="_blank" rel="noopener">Download APK ↓</a></div>
-        </div>
-      </article>
-      <article class="app" data-search="coming soon new app">
-        <div class="appicon">✨</div>
-        <div class="appmain">
-          <h3>More apps coming soon</h3>
-          <div class="meta">Tournament Plays</div>
-          <p class="desc">New apps and updates will appear here.</p>
-          <div class="appfoot"><span class="version">Stay tuned</span><span class="version">Coming soon</span></div>
-        </div>
-      </article>
-    </div>
-    <div class="empty" id="empty">No apps found. Try another search.</div>
-  </section>
-
-  <section class="wrap" id="how">
-    <div class="section-head"><div><h2>How to install</h2><p>Three simple steps for Android users.</p></div></div>
-    <div class="how">
-      <div class="step"><span>①</span><b>Download the APK</b><p>Tap the download button for the app you want.</p></div>
-      <div class="step"><span>②</span><b>Allow installation</b><p>If Android asks, allow your browser or file manager to install unknown apps.</p></div>
-      <div class="step"><span>③</span><b>Install and open</b><p>Open the downloaded APK and follow Android's installation prompts.</p></div>
-    </div>
-    <div class="notice" style="margin-top:18px">
-      <span>🛡️</span><div><strong>Download safely</strong>Only install APKs from a developer you trust. Scan files before installing, review app permissions, and keep your device protected. Tournament Plays is an independent download page and is not affiliated with Google Play.</div>
-    </div>
-  </section>
+<div class="wrap hero">
+<div class="pill">● ANDROID APP DOWNLOAD</div>
+<h1>TOURNAMENT <span class="gradient">PLAYS</span></h1>
+<p>Welcome to the official Tournament Plays download page. Download the Android APK using the button below.</p>
+<div class="card">
+<div class="apphead"><div class="appicon">🏆</div><div><h2>Tournament Plays</h2><div class="sub">Android application</div><span class="tag">Available to download</span></div></div>
+<div class="details">
+<div class="detail"><b>1.0.0</b><span>Version</span></div>
+<div class="detail"><b>APK</b><span>File type</span></div>
+<div class="detail"><b>Android</b><span>Platform</span></div>
+</div>
+<p class="desc">Tap the button below to download Tournament Plays APK. If the download does not start, open the release link directly.</p>
+<a class="download" href="https://github.com/pankajkumar6363803-source/tournament-plays/releases/download/v1.0.0/Tournament.Plays.apk" target="_blank" rel="noopener noreferrer" download>⬇ DOWNLOAD TOURNAMENT PLAYS APK</a>
+<p class="under">Download hosted on GitHub Releases · Version 1.0.0</p>
+</div>
+</div>
+<section class="wrap" id="install">
+<h3>How to install</h3>
+<div class="steps">
+<div class="step"><span>01</span><b>Download APK</b><p>Tap the download button and wait for the APK file to finish downloading.</p></div>
+<div class="step"><span>02</span><b>Allow install</b><p>If Android asks, allow your browser to install apps from this source.</p></div>
+<div class="step"><span>03</span><b>Install app</b><p>Open the downloaded APK and follow the installation instructions.</p></div>
+</div>
+<div class="info"><p><b style="color:#fff">Safety note:</b> Install APK files only if you trust the developer. Review requested permissions and scan the file before installing. This independent website is not affiliated with Google Play.</p></div>
+</section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> Tournament Plays. All rights reserved.</span><span>Independent Android APK download website</span></div></footer>
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const search = document.getElementById('search');
-  const cards = [...document.querySelectorAll('.app')];
-  const empty = document.getElementById('empty');
-  search.addEventListener('input', () => {
-    const q = search.value.trim().toLowerCase();
-    let visible = 0;
-    cards.forEach(card => {
-      const show = (card.dataset.search + ' ' + card.innerText).toLowerCase().includes(q);
-      card.style.display = show ? 'flex' : 'none';
-      if (show) visible++;
+<footer><div class="wrap">© <span id="year"></span> Tournament Plays · All rights reserved.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
+;
     });
     empty.style.display = visible ? 'none' : 'block';
   });
